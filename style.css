@@ -1,0 +1,628 @@
+/* ฟอนต์และพื้นฐาน */
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500&display=swap');
+
+body {
+    font-family: 'Kanit', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #faf6f1;
+    color: #3e2f1c;
+    line-height: 1.6;
+}
+
+/* Hero Section */
+.hero {
+    background: 
+        linear-gradient(rgba(44, 19, 6, 0.7), rgba(44, 19, 6, 0.7)),
+        url('https://i.pinimg.com/736x/6d/d0/4f/6dd04f91eb9a2510cdfdfa8c12c51f27.jpg') center/cover no-repeat;
+    background-attachment: fixed;
+    color: #fff;
+    text-align: center;
+    padding: 120px 20px;
+    position: relative;
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: inset 0 0 100px rgba(0, 0, 0, 0.5);
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(circle at center, transparent 40%, rgba(0,0,0,0.4)),
+        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="4" height="4"><circle cx="2" cy="2" r="1" fill="white" opacity="0.1"/></svg>') repeat;
+    opacity: 0.8;
+    pointer-events: none;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    letter-spacing: 2px;
+}
+
+.hero p {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.btn {
+    background-color: #a67c52;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+}
+
+.btn:hover {
+    background-color: #8b6b3d;
+    transform: translateY(-2px);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Menu Section */
+.menu {
+    padding: 80px 20px;
+    background: 
+        linear-gradient(135deg, rgba(255,245,230,0.9) 0%, rgba(255,255,255,0.9) 100%),
+        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100"><path d="M30,50 A20,20 0 1,1 70,50 A20,20 0 1,1 30,50 Z" fill="none" stroke="%23c49b63" stroke-width="2" opacity="0.1"/></svg>') repeat;
+    position: relative;
+    overflow: hidden;
+}
+
+.menu::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(circle at 30% 20%, rgba(196,155,99,0.1) 0%, transparent 50%),
+        radial-gradient(circle at 70% 80%, rgba(196,155,99,0.1) 0%, transparent 50%);
+    z-index: 1;
+}
+
+.menu > * {
+    position: relative;
+    z-index: 2;
+}
+
+.menu h2 {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 2.5rem;
+    color: #3e2f1c;
+    position: relative;
+}
+
+.menu h2::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 3px;
+    background-color: #c49b63;
+    margin: 15px auto;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.menu-item {
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+    position: relative;
+    cursor: pointer;
+}
+
+.menu-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.4), transparent);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.menu-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.menu-item h3 {
+    margin: 20px 0 10px;
+    color: #3e2f1c;
+    font-size: 1.3rem;
+    transition: color 0.3s ease;
+    padding: 0 15px;
+}
+
+.menu-item p {
+    color: #c49b63;
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease;
+    padding: 0 15px;
+}
+
+.menu-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.menu-item:hover::before {
+    opacity: 1;
+}
+
+.menu-item:hover img {
+    transform: scale(1.1) translateY(-5px);
+}
+
+.menu-item:hover h3 {
+    color: #c49b63;
+}
+
+.menu-item:hover p {
+    transform: scale(1.1);
+    color: #8b6b3d;
+}
+
+/* About Us */
+.about {
+    padding: 80px 20px;
+    background: 
+        linear-gradient(45deg, rgba(246,242,237,0.95) 0%, rgba(255,255,255,0.95) 100%),
+        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60"><path d="M30,10 C40,10 40,50 30,50 C20,50 20,10 30,10 Z" fill="%23c49b63" opacity="0.05"/></svg>') repeat;
+    position: relative;
+    overflow: hidden;
+}
+
+.about::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: 
+        linear-gradient(to right, 
+            transparent,
+            rgba(196,155,99,0.3),
+            transparent
+        );
+}
+
+.about h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #3e2f1c;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+.about h2::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 3px;
+    background-color: #c49b63;
+    margin: 15px auto;
+}
+
+.about-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.about-content p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #5d4037;
+}
+
+.about-content img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.about-content img:hover {
+    transform: scale(1.02);
+}
+
+/* Order Section */
+.order {
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #fff 0%, #f9f5f0 100%);
+}
+
+.order-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    padding: 30px;
+}
+
+.cart-items {
+    margin-bottom: 30px;
+}
+
+.order-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.item-name {
+    flex: 2;
+}
+
+.item-price {
+    flex: 1;
+    text-align: right;
+}
+
+.item-quantity {
+    flex: 2;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.item-quantity button {
+    width: 30px;
+    height: 30px;
+    border: none;
+    background: #a67c52;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.item-quantity input {
+    width: 50px;
+    text-align: center;
+    padding: 5px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.remove-btn {
+    padding: 5px 10px;
+    background: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.order-summary {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.summary-item.total {
+    border-top: 2px solid #ddd;
+    padding-top: 10px;
+    font-weight: bold;
+}
+
+.delivery-options {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.delivery-option {
+    margin-bottom: 15px;
+}
+
+.delivery-details {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.submit-order {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background: #a67c52;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: background-color 0.3s;
+}
+
+.submit-order:hover {
+    background: #8b6b3d;
+}
+
+.add-to-cart {
+    display: block;
+    width: 100%;
+    padding: 8px;
+    background: #a67c52;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.add-to-cart:hover {
+    background: #8b6b3d;
+}
+
+/* Contact Section */
+.contact {
+    padding: 80px 20px;
+    background: 
+        linear-gradient(135deg, rgba(255,255,255,0.97) 0%, rgba(249,245,240,0.97) 100%),
+        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80"><path d="M40,20 A20,20 0 1,1 40,60 L20,60 L20,20 Z" fill="%23c49b63" opacity="0.03"/></svg>') repeat;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.contact::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(circle at 20% 30%, rgba(196,155,99,0.05) 0%, transparent 50%),
+        radial-gradient(circle at 80% 70%, rgba(196,155,99,0.05) 0%, transparent 50%);
+    z-index: 1;
+}
+
+.contact > * {
+    position: relative;
+    z-index: 2;
+}
+
+.contact h2 {
+    font-size: 2.5rem;
+    color: #3e2f1c;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+.contact h2::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 3px;
+    background-color: #c49b63;
+    margin: 15px auto;
+}
+
+.contact-info {
+    max-width: 800px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.contact-info div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    font-size: 1rem;
+    color: #5d4037;
+    transition: all 0.3s ease;
+    padding: 12px 20px;
+    border-radius: 8px;
+    background: #fff;
+    margin-bottom: 10px;
+}
+
+.contact-info div:hover {
+    transform: translateY(-2px);
+    background: #f9f5f0;
+    color: #a67c52;
+}
+
+.contact-info span {
+    font-size: 1.5rem;
+    transition: transform 0.3s ease;
+}
+
+.contact-info div:hover span {
+    transform: scale(1.2);
+}
+
+.map {
+    width: 100%;
+    max-width: 800px;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    margin-top: 30px;
+}
+
+/* Footer */
+footer {
+    background: #3e2f1c;
+    color: white;
+    text-align: center;
+    padding: 25px 20px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+footer p {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+footer a {
+    color: #c49b63;
+    margin: 0 15px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    position: relative;
+    padding: 5px 0;
+}
+
+footer a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: #c49b63;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+footer a:hover {
+    color: #fff;
+}
+
+footer a:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .hero h1 {
+        font-size: 3rem;
+    }
+    
+    .about-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .about-content img {
+        max-width: 600px;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .hero p {
+        font-size: 1.2rem;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .menu-grid {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+    }
+    
+    .contact-info {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+    
+    .btn {
+        width: 100%;
+        max-width: 250px;
+    }
+    
+    .menu h2,
+    .about h2,
+    .contact h2 {
+        font-size: 2rem;
+    }
+}

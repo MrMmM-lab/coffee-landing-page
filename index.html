@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DiDi Coffy Shop</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+  <link rel="stylesheet" href="ร้านกาแฟ.css">
+</head>
+<body>
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-content">
+      <h1>DiDi Coffy Shop</h1>
+      <p>Freshly Brewed Happiness</p>
+      <div class="hero-buttons">
+        <a href="#menu" class="btn">See Menu</a>
+        <a href="#contact" class="btn">Order Now</a>
+      </div>
+  </header>
+
+  <!-- Menu Section -->
+  <section id="menu" class="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-grid">
+      <div class="menu-item">
+        <img src="https://i.pinimg.com/736x/c8/d6/b6/c8d6b6288dba8e9ab546c9291717b2bb.jpg" alt="Espresso" />
+        <h3>Espresso</h3>
+        <p>฿30</p>
+        <button onclick="addToCart('Espresso', 30)" class="add-to-cart">เพิ่มลงตะกร้า</button>
+      </div>
+      <div class="menu-item">
+        <img src="https://i.pinimg.com/1200x/81/92/d0/8192d09109331ac9779f9aa7b87d2693.jpg" alt="Latte" />
+        <h3>Latte</h3>
+        <p>฿35</p>
+        <button onclick="addToCart('Espresso', 30)" class="add-to-cart">เพิ่มลงตะกร้า</button>
+      </div>
+      <div class="menu-item">
+        <img src="https://i.pinimg.com/1200x/bd/dd/2f/bddd2f2a0abb6e0d1bf615b468020f8e.jpg" alt="Cappuccino" />
+        <h3>Cappuccino</h3>
+        <p>฿35</p>
+        <button onclick="addToCart('Espresso', 30)" class="add-to-cart">เพิ่มลงตะกร้า</button>
+      </div>
+      <div class="menu-item">
+        <img src="https://i.pinimg.com/1200x/ba/19/a0/ba19a042ba2002c39fee79a8ffa69715.jpg" alt="Matcha" />
+        <h3>Matcha Latte</h3>
+        <p>฿35</p>
+        <button onclick="addToCart('Espresso', 30)" class="add-to-cart">เพิ่มลงตะกร้า</button>
+      </div>
+      <div class="menu-item">
+        <img src="https://i.pinimg.com/1200x/f4/24/b4/f424b4a5859de732ca5dbb0b82430229.jpg" alt="CoCo" />
+        <h3>CoCo</h3>
+        <p>฿25</p>
+        <button onclick="addToCart('Espresso', 30)" class="add-to-cart">เพิ่มลงตะกร้า</button>
+      </div>
+      <div class="menu-item">
+        <img src="https://i.pinimg.com/736x/1d/92/75/1d9275d06b87b78fc1405a526017a874.jpg" alt="นมเย็น" />
+        <h3>นมเย็น</h3>
+        <p>฿30</p>
+        <button onclick="addToCart('Espresso', 30)" class="add-to-cart">เพิ่มลงตะกร้า</button>
+      </div>
+      <div class="menu-item">
+        <img src="https://i.pinimg.com/1200x/d7/76/8a/d7768ab85c3fbe85796ca346dce78478.jpg" alt="ชาเย็น" />
+        <h3>ชาเย็น</h3>
+        <p>฿25</p>
+        <button onclick="addToCart('Espresso', 30)" class="add-to-cart">เพิ่มลงตะกร้า</button>
+      </div>
+      <div class="menu-item">
+        <img src="https://i.pinimg.com/736x/4f/7a/60/4f7a608bd5384c201a6d707b16263616.jpg" alt="สตอเบอรี่โซดา" />
+        <h3>สตอเบอรี่โซดา</h3>
+        <p>฿20</p>
+        <button onclick="addToCart('Espresso', 30)" class="add-to-cart">เพิ่มลงตะกร้า</button>
+      </div>
+      <div class="menu-item">
+        <img src="https://i.pinimg.com/1200x/6e/4c/de/6e4cde7462d531bdcb3bbe1da3c47bbe.jpg" alt="ลิ้นจี่โซดา" />
+        <h3>ลิ้นจี่โซดา</h3>
+        <p>฿20</p>
+        <button onclick="addToCart('Espresso', 30)" class="add-to-cart">เพิ่มลงตะกร้า</button>
+      </div>
+      <div class="menu-item">
+        <img src="https://i.pinimg.com/736x/de/36/64/de36645483d7d30a09e9e2c54833cdba.jpg" alt="บลูฮาวาย" />
+        <h3>บลูฮาวาย</h3>
+        <p>฿20</p>
+        <button onclick="addToCart('Espresso', 30)" class="add-to-cart">เพิ่มลงตะกร้า</button>
+      </div>
+      <div class="menu-item">
+        <img src="https://i.pinimg.com/736x/c5/be/2c/c5be2c65c322c61e26f9e7afd1f6e8a2.jpg" alt="ส้มโซดา" />
+        <h3>ส้มโซดา</h3>
+        <p>฿20</p>
+        <button onclick="addToCart('Espresso', 30)" class="add-to-cart">เพิ่มลงตะกร้า</button>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about">
+    <h2>About Us</h2>
+    <div class="about-content">
+      <p>
+        DiDi Coffy Shop เป็นร้านกาแฟบรรยากาศอบอุ่น ที่เน้นความสดใหม่ของกาแฟทุกแก้ว
+        เราคัดเมล็ดกาแฟคุณภาพสูงจากแหล่งปลูกที่ดีที่สุดในประเทศไทย
+      </p>
+      <img src="https://i.pinimg.com/736x/fb/88/8f/fb888f5483ed29cbd7badc2532919f69.jpg" alt="Coffee Shop" />
+    </div>
+  </section>
+
+  <!-- Order Section -->
+  <section id="order" class="order">
+    <h2>ตะกร้าสินค้า</h2>
+    <div class="order-container">
+      <div id="cart-items" class="cart-items">
+        <!-- รายการสินค้าจะถูกเพิ่มที่นี่ด้วย JavaScript -->
+      </div>
+      
+      <div class="order-summary">
+        <h3>สรุปคำสั่งซื้อ</h3>
+        <div class="summary-item">
+          <span>ราคารวม:</span>
+          <span>฿<span id="subtotal">0</span></span>
+        </div>
+        <div class="summary-item">
+          <span>ค่าจัดส่ง:</span>
+          <span>฿<span id="delivery-fee">0</span></span>
+        </div>
+        <div class="summary-item total">
+          <span>ราคารวมทั้งสิ้น:</span>
+          <span>฿<span id="total">0</span></span>
+        </div>
+      </div>
+      
+      <div class="delivery-options">
+        <h3>วิธีการจัดส่ง</h3>
+        <div class="delivery-option">
+          <input type="radio" id="pickup" name="delivery" data-fee="0" onchange="calculateTotal()">
+          <label for="pickup">รับที่ร้าน (ฟรี)</label>
+        </div>
+        <div class="delivery-option">
+          <input type="radio" id="delivery-normal" name="delivery" data-fee="20" onchange="calculateTotal()">
+          <label for="delivery-normal">ส่งด่วน (฿20) - ระยะทางไม่เกิน 5 กม.</label>
+        </div>
+        <div class="delivery-option">
+          <input type="radio" id="delivery-express" name="delivery" data-fee="40" onchange="calculateTotal()">
+          <label for="delivery-express">ส่งด่วนพิเศษ (฿40) - ทุกระยะทาง</label>
+        </div>
+        
+        <div class="delivery-details">
+          <div class="form-group">
+            <label for="delivery-distance">ระยะทาง (กม.):</label>
+            <input type="number" id="delivery-distance" min="0" step="0.1" onchange="checkDeliveryDistance()">
+          </div>
+          <div class="form-group">
+            <label for="delivery-address">ที่อยู่จัดส่ง:</label>
+            <textarea id="delivery-address" rows="3"></textarea>
+          </div>
+        </div>
+        
+        <button onclick="submitOrder()" class="submit-order">สั่งซื้อ</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <div class="contact-info">
+      <div><span>📞</span> 081-234-5678</div>
+      <div><span>✉️</span> didicoffee@example.com</div>
+      <div><span>📍</span> 123 Coffee St., Bangkok, Thailand</div>
+      <img src="https://maps.app.goo.gl/GuurZDv9tQgv6JmC7" alt="Google Map" class="map" />
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Follow us on:</p>
+    <a href="#">Facebook</a> | <a href="#">Instagram</a>
+  </footer>
+</body>
+</html>
